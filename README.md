@@ -20,7 +20,7 @@ A modern, multilingual (Finnish, Swedish, English) personal portfolio and blog b
 - **Styling**: [Tailwind CSS](https://tailwindcss.com/)
 - **Language**: TypeScript
 - **Package Manager**: PNPM
-- **Deployment**: Netlify
+- **Deployment**: Netlify [![Netlify Status](https://api.netlify.com/api/v1/badges/269ec2af-b6fa-47cc-b869-459d37eb0b7e/deploy-status)](https://app.netlify.com/projects/tlxo-fi-blog/deploys)
 - **Image Repository**: Flickr
 
 ## 📁 Project Structure
