@@ -1,0 +1,167 @@
+---
+import Layout from '../layouts/Layout.astro';
+import FlickrImage from '../components/FlickrImage.astro';
+import { getLangFromUrl, useTranslations } from '../i18n/utils';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+---
+
+<Layout title={t('nav.home')}>
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-br from-blue-50 to-indigo-100 dark:from-gray-800 dark:to-gray-900 py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <h1 class="text-4xl md:text-6xl font-bold text-gray-900 dark:text-white mb-6">
+          {t('site.title')}
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-8 max-w-3xl mx-auto">
+          {t('site.description')}
+        </p>
+        <div class="space-x-4">
+          <a
+            href="/portfolio"
+            class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+          >
+            {t('nav.portfolio')}
+          </a>
+          <a
+            href="/contact"
+            class="inline-block border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+          >
+            {t('nav.contact')}
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Work Section -->
+  <section class="py-16 bg-white dark:bg-gray-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center text-gray-900 dark:text-white mb-12">
+        Featured Work
+      </h2>
+      
+      <!-- Placeholder for Flickr images - Replace with actual photo IDs -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Example Flickr image integration - replace with your actual photo data -->
+        <div class="bg-gray-100 dark:bg-gray-800 rounded-lg p-6 text-center">
+          <div class="w-full h-48 bg-gray-200 dark:bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+            <p class="text-gray-500 dark:text-gray-400 text-sm">
+              Flickr Image Placeholder
+              <br />
+              <span class="text-xs">Replace with FlickrImage component</span>
+            </p>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">
+            Project Title
+          </h3>
+          <p class="text-gray-600 dark:text-gray-300 text-sm">
+            Project description will go here.
+          </p>
+        </div>
+
+        <div class="bg-gray-100 dark:bg-gray-800 rounded-lg p-6 text-center">
+          <div class="w-full h-48 bg-gray-200 dark:bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+            <p class="text-gray-500 dark:text-gray-400 text-sm">
+              Flickr Image Placeholder
+              <br />
+              <span class="text-xs">Replace with FlickrImage component</span>
+            </p>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">
+            Another Project
+          </h3>
+          <p class="text-gray-600 dark:text-gray-300 text-sm">
+            Another project description.
+          </p>
+        </div>
+
+        <div class="bg-gray-100 dark:bg-gray-800 rounded-lg p-6 text-center">
+          <div class="w-full h-48 bg-gray-200 dark:bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+            <p class="text-gray-500 dark:text-gray-400 text-sm">
+              Flickr Image Placeholder
+              <br />
+              <span class="text-xs">Replace with FlickrImage component</span>
+            </p>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">
+            Third Project
+          </h3>
+          <p class="text-gray-600 dark:text-gray-300 text-sm">
+            Third project description.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Preview Section -->
+  <section class="py-16 bg-gray-50 dark:bg-gray-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">
+          Latest Blog Posts
+        </h2>
+        <a 
+          href="/blog" 
+          class="text-blue-600 dark:text-blue-400 hover:underline focus:ring-2 focus:ring-blue-500 focus:outline-none rounded"
+        >
+          View all posts →
+        </a>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Blog post previews will go here -->
+        <article class="bg-white dark:bg-gray-900 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200 overflow-hidden">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">
+              <a href="/blog/sample-post" class="hover:text-blue-600 dark:hover:text-blue-400 focus:ring-2 focus:ring-blue-500 focus:outline-none rounded">
+                Sample Blog Post
+              </a>
+            </h3>
+            <p class="text-gray-600 dark:text-gray-300 mb-4">
+              This is a sample blog post excerpt. Replace with actual content.
+            </p>
+            <div class="flex items-center text-sm text-gray-500 dark:text-gray-400">
+              <time datetime="2024-01-15">January 15, 2024</time>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-white dark:bg-gray-900 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200 overflow-hidden">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">
+              <a href="/blog/another-post" class="hover:text-blue-600 dark:hover:text-blue-400 focus:ring-2 focus:ring-blue-500 focus:outline-none rounded">
+                Another Blog Post
+              </a>
+            </h3>
+            <p class="text-gray-600 dark:text-gray-300 mb-4">
+              Another sample blog post excerpt for demonstration.
+            </p>
+            <div class="flex items-center text-sm text-gray-500 dark:text-gray-400">
+              <time datetime="2024-01-10">January 10, 2024</time>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-white dark:bg-gray-900 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200 overflow-hidden">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">
+              <a href="/blog/third-post" class="hover:text-blue-600 dark:hover:text-blue-400 focus:ring-2 focus:ring-blue-500 focus:outline-none rounded">
+                Third Blog Post
+              </a>
+            </h3>
+            <p class="text-gray-600 dark:text-gray-300 mb-4">
+              A third sample blog post for the homepage preview.
+            </p>
+            <div class="flex items-center text-sm text-gray-500 dark:text-gray-400">
+              <time datetime="2024-01-05">January 5, 2024</time>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</Layout>
