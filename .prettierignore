@@ -1,0 +1,47 @@
+# Build outputs
+dist/
+.output/
+.astro/
+
+# Dependencies
+node_modules/
+pnpm-lock.yaml
+
+# Environment files
+.env
+.env.*
+
+# Generated files
+*.min.js
+*.min.css
+
+# Cache directories
+.cache/
+.parcel-cache/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Coverage reports
+coverage/
+
+# Netlify
+.netlify/
+
+# Auto-generated files
+public/favicon.svg
+public/robots.txt
+
+# Lock files
+package-lock.json
+yarn.lock

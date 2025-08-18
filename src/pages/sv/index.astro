@@ -9,7 +9,9 @@ const t = useTranslations(lang);
 
 <Layout title={t('nav.home')}>
   <!-- Hero Section -->
-  <section class="bg-gradient-to-br from-blue-50 to-indigo-100 dark:from-gray-800 dark:to-gray-900 py-20">
+  <section
+    class="bg-gradient-to-br from-blue-50 to-indigo-100 dark:from-gray-800 dark:to-gray-900 py-20"
+  >
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center">
         <h1 class="text-4xl md:text-6xl font-bold text-gray-900 dark:text-white mb-6">
@@ -42,54 +44,48 @@ const t = useTranslations(lang);
       <h2 class="text-3xl font-bold text-center text-gray-900 dark:text-white mb-12">
         Utvalda arbeten
       </h2>
-      
+
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         <div class="bg-gray-100 dark:bg-gray-800 rounded-lg p-6 text-center">
-          <div class="w-full h-48 bg-gray-200 dark:bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+          <div
+            class="w-full h-48 bg-gray-200 dark:bg-gray-700 rounded-lg mb-4 flex items-center justify-center"
+          >
             <p class="text-gray-500 dark:text-gray-400 text-sm">
               Flickr-bild placeholder
               <br />
               <span class="text-xs">Ersätt med FlickrImage-komponent</span>
             </p>
           </div>
-          <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">
-            Projektnamn
-          </h3>
-          <p class="text-gray-600 dark:text-gray-300 text-sm">
-            Projektbeskrivning kommer här.
-          </p>
+          <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Projektnamn</h3>
+          <p class="text-gray-600 dark:text-gray-300 text-sm">Projektbeskrivning kommer här.</p>
         </div>
 
         <div class="bg-gray-100 dark:bg-gray-800 rounded-lg p-6 text-center">
-          <div class="w-full h-48 bg-gray-200 dark:bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+          <div
+            class="w-full h-48 bg-gray-200 dark:bg-gray-700 rounded-lg mb-4 flex items-center justify-center"
+          >
             <p class="text-gray-500 dark:text-gray-400 text-sm">
               Flickr-bild placeholder
               <br />
               <span class="text-xs">Ersätt med FlickrImage-komponent</span>
             </p>
           </div>
-          <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">
-            Annat projekt
-          </h3>
-          <p class="text-gray-600 dark:text-gray-300 text-sm">
-            Beskrivning av annat projekt.
-          </p>
+          <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Annat projekt</h3>
+          <p class="text-gray-600 dark:text-gray-300 text-sm">Beskrivning av annat projekt.</p>
         </div>
 
         <div class="bg-gray-100 dark:bg-gray-800 rounded-lg p-6 text-center">
-          <div class="w-full h-48 bg-gray-200 dark:bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+          <div
+            class="w-full h-48 bg-gray-200 dark:bg-gray-700 rounded-lg mb-4 flex items-center justify-center"
+          >
             <p class="text-gray-500 dark:text-gray-400 text-sm">
               Flickr-bild placeholder
               <br />
               <span class="text-xs">Ersätt med FlickrImage-komponent</span>
             </p>
           </div>
-          <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">
-            Tredje projektet
-          </h3>
-          <p class="text-gray-600 dark:text-gray-300 text-sm">
-            Beskrivning av tredje projektet.
-          </p>
+          <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Tredje projektet</h3>
+          <p class="text-gray-600 dark:text-gray-300 text-sm">Beskrivning av tredje projektet.</p>
         </div>
       </div>
     </div>
@@ -99,22 +95,25 @@ const t = useTranslations(lang);
   <section class="py-16 bg-gray-50 dark:bg-gray-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
-        <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">
-          Senaste blogginläggen
-        </h2>
-        <a 
-          href="/sv/blog" 
+        <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Senaste blogginläggen</h2>
+        <a
+          href="/sv/blog"
           class="text-blue-600 dark:text-blue-400 hover:underline focus:ring-2 focus:ring-blue-500 focus:outline-none rounded"
         >
           Visa alla inlägg →
         </a>
       </div>
-      
+
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <article class="bg-white dark:bg-gray-900 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200 overflow-hidden">
+        <article
+          class="bg-white dark:bg-gray-900 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200 overflow-hidden"
+        >
           <div class="p-6">
             <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">
-              <a href="/sv/blog/exempel-inlagg" class="hover:text-blue-600 dark:hover:text-blue-400 focus:ring-2 focus:ring-blue-500 focus:outline-none rounded">
+              <a
+                href="/sv/blog/exempel-inlagg"
+                class="hover:text-blue-600 dark:hover:text-blue-400 focus:ring-2 focus:ring-blue-500 focus:outline-none rounded"
+              >
                 Exempel blogginlägg
               </a>
             </h3>

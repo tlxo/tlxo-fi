@@ -1,13 +1,17 @@
 # Multilingual Portfolio & Blog
 
-A modern, multilingual (Finnish, Swedish, English) personal portfolio and blog built with Astro, Tailwind CSS, and designed for accessibility. Features Flickr integration for image management and is optimized for Netlify deployment.
+A modern, multilingual (Finnish, Swedish, English) personal portfolio and blog
+built with Astro, Tailwind CSS, and designed for accessibility. Features Flickr
+integration for image management and is optimized for Netlify deployment.
 
 ## 🚀 Features
 
-- **Multilingual Support**: Full internationalization with Finnish, Swedish, and English
+- **Multilingual Support**: Full internationalization with Finnish, Swedish, and
+  English
 - **Accessibility First**: WCAG 2.1 AA compliant with screen reader support
 - **Modern Tech Stack**: Astro + TypeScript + Tailwind CSS
-- **Flickr Integration**: Custom component for seamless photo gallery integration
+- **Flickr Integration**: Custom component for seamless photo gallery
+  integration
 - **Responsive Design**: Mobile-first, works on all devices
 - **Dark Mode**: Automatic dark/light theme support
 - **SEO Optimized**: Meta tags, Open Graph, and structured data
@@ -20,7 +24,8 @@ A modern, multilingual (Finnish, Swedish, English) personal portfolio and blog b
 - **Styling**: [Tailwind CSS](https://tailwindcss.com/)
 - **Language**: TypeScript
 - **Package Manager**: PNPM
-- **Deployment**: Netlify [![Netlify Status](https://api.netlify.com/api/v1/badges/269ec2af-b6fa-47cc-b869-459d37eb0b7e/deploy-status)](https://app.netlify.com/projects/tlxo-fi-blog/deploys)
+- **Deployment**: Netlify
+  [![Netlify Status](https://api.netlify.com/api/v1/badges/269ec2af-b6fa-47cc-b869-459d37eb0b7e/deploy-status)](https://app.netlify.com/projects/tlxo-fi-blog/deploys)
 - **Image Repository**: Flickr
 
 ## 📁 Project Structure
@@ -55,29 +60,31 @@ A modern, multilingual (Finnish, Swedish, English) personal portfolio and blog b
 
 ### Prerequisites
 
-- Node.js 18+ 
+- Node.js 18+
 - PNPM package manager
 
 ### Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone <your-repo-url>
    cd tlxo-fi-portfolio
    ```
 
 2. **Install dependencies**
+
    ```bash
    pnpm install
    ```
 
 3. **Start development server**
+
    ```bash
    pnpm dev
    ```
 
-4. **Open in browser**
-   Navigate to `http://localhost:4321`
+4. **Open in browser** Navigate to `http://localhost:4321`
 
 ### Building for Production
 
@@ -91,7 +98,7 @@ The built site will be in the `dist/` directory.
 
 The site supports three languages:
 
-- **English** (default): `/` 
+- **English** (default): `/`
 - **Finnish**: `/fi/`
 - **Swedish**: `/sv/`
 
@@ -116,9 +123,9 @@ The `FlickrImage` component provides seamless integration with Flickr:
 import FlickrImage from '../components/FlickrImage.astro';
 ---
 
-<FlickrImage 
+<FlickrImage
   photoId="your-photo-id"
-  secret="your-photo-secret" 
+  secret="your-photo-secret"
   server="your-server-id"
   title="Photo title"
   alt="Alternative text"
@@ -177,20 +184,46 @@ The `netlify.toml` file is already configured for optimal deployment.
 ### Other Platforms
 
 For other platforms, use:
+
 - Build command: `pnpm build`
 - Output directory: `dist`
 - Node.js version: 18+
 
 ## 📝 Commands
 
-| Command                | Action                                           |
-| :--------------------- | :----------------------------------------------- |
-| `pnpm install`         | Install dependencies                              |
-| `pnpm dev`             | Start local dev server at `localhost:4321`      |
-| `pnpm build`           | Build production site to `./dist/`              |
-| `pnpm preview`         | Preview build locally, before deploying         |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check`|
-| `pnpm astro --help`    | Get help using the Astro CLI                    |
+| Command             | Action                                           |
+| :------------------ | :----------------------------------------------- |
+| `pnpm install`      | Install dependencies                             |
+| `pnpm dev`          | Start local dev server at `localhost:4321`       |
+| `pnpm build`        | Build production site to `./dist/`               |
+| `pnpm preview`      | Preview build locally, before deploying          |
+| `pnpm format`       | Format all files with Prettier                   |
+| `pnpm format:check` | Check if files are formatted correctly           |
+| `pnpm astro ...`    | Run CLI commands like `astro add`, `astro check` |
+| `pnpm astro --help` | Get help using the Astro CLI                     |
+
+## 🎨 Code Formatting
+
+This project uses [Prettier](https://prettier.io/) for consistent code
+formatting with the following features:
+
+- **Automatic formatting** for Astro, TypeScript, JavaScript, CSS, and Markdown
+  files
+- **Astro plugin support** for proper `.astro` file formatting
+- **VS Code integration** with format-on-save enabled
+- **Customized settings** optimized for multilingual content
+
+### Prettier Commands:
+
+- `pnpm format` - Format all files
+- `pnpm format:check` - Check formatting without changing files
+- Files are automatically formatted on save in VS Code
+
+### Configuration:
+
+- `.prettierrc.json` - Prettier configuration
+- `.prettierignore` - Files to exclude from formatting
+- `.vscode/settings.json` - VS Code integration settings
 
 ## 🤝 Contributing
 

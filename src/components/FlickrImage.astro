@@ -10,15 +10,15 @@ interface Props {
   loading?: 'lazy' | 'eager';
 }
 
-const { 
-  photoId, 
-  secret, 
-  server, 
-  title, 
-  alt, 
-  size = 'm', 
+const {
+  photoId,
+  secret,
+  server,
+  title,
+  alt,
+  size = 'm',
   className = '',
-  loading = 'lazy'
+  loading = 'lazy',
 } = Astro.props;
 
 // Flickr URL format: https://live.staticflickr.com/{server-id}/{id}_{secret}_{size-suffix}.jpg
@@ -27,26 +27,26 @@ const flickrPageUrl = `https://www.flickr.com/photos/user/${photoId}`;
 
 // Size dimensions for better loading performance
 const sizeDimensions = {
-  'sq': { width: 75, height: 75 },    // square 75x75
-  't': { width: 100, height: 100 },   // thumbnail, 100 on longest side
-  's': { width: 240, height: 240 },   // small, 240 on longest side
-  'q': { width: 150, height: 150 },   // large square 150x150
-  'm': { width: 500, height: 500 },   // medium, 500 on longest side
-  'n': { width: 320, height: 320 },   // small, 320 on longest side
-  'w': { width: 400, height: 400 },   // medium 400, 400 on longest side
-  'z': { width: 640, height: 640 },   // medium 640, 640 on longest side
-  'c': { width: 800, height: 800 },   // medium 800, 800 on longest side
-  'b': { width: 1024, height: 1024 }, // large, 1024 on longest side
-  'h': { width: 1600, height: 1600 }, // large 1600, 1600 on longest side
-  'k': { width: 2048, height: 2048 }, // large 2048, 2048 on longest side
-  'o': { width: null, height: null }   // original
+  sq: { width: 75, height: 75 }, // square 75x75
+  t: { width: 100, height: 100 }, // thumbnail, 100 on longest side
+  s: { width: 240, height: 240 }, // small, 240 on longest side
+  q: { width: 150, height: 150 }, // large square 150x150
+  m: { width: 500, height: 500 }, // medium, 500 on longest side
+  n: { width: 320, height: 320 }, // small, 320 on longest side
+  w: { width: 400, height: 400 }, // medium 400, 400 on longest side
+  z: { width: 640, height: 640 }, // medium 640, 640 on longest side
+  c: { width: 800, height: 800 }, // medium 800, 800 on longest side
+  b: { width: 1024, height: 1024 }, // large, 1024 on longest side
+  h: { width: 1600, height: 1600 }, // large 1600, 1600 on longest side
+  k: { width: 2048, height: 2048 }, // large 2048, 2048 on longest side
+  o: { width: null, height: null }, // original
 };
 
 const dimensions = sizeDimensions[size];
 ---
 
 <figure class={`flickr-image ${className}`}>
-  <a 
+  <a
     href={flickrPageUrl}
     target="_blank"
     rel="noopener noreferrer"
@@ -67,7 +67,7 @@ const dimensions = sizeDimensions[size];
   <figcaption class="mt-2 text-sm text-gray-600 dark:text-gray-400 text-center">
     {title}
     <br />
-    <a 
+    <a
       href={flickrPageUrl}
       target="_blank"
       rel="noopener noreferrer"
@@ -83,7 +83,7 @@ const dimensions = sizeDimensions[size];
   .flickr-image {
     max-width: 100%;
   }
-  
+
   .flickr-image img {
     display: block;
     margin: 0 auto;
