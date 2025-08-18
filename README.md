@@ -1,7 +1,7 @@
 # Multilingual Portfolio & Blog
 
 A modern, multilingual (Finnish, Swedish, English) personal portfolio and blog
-built with Astro, Tailwind CSS, and designed for accessibility. Features Flickr
+built with Astro, PostCSS, and designed for accessibility. Features Flickr
 integration for image management and is optimized for Netlify deployment.
 
 ## 🚀 Features
@@ -50,7 +50,7 @@ integration for image management and is optimized for Netlify deployment.
 │   │   └── sv/
 │   │       └── index.astro         # Swedish homepage
 │   └── styles/
-│       └── global.css              # Global Tailwind styles
+│       └── global.css              # Global PostCSS styles
 ├── astro.config.mjs                # Astro configuration
 ├── netlify.toml                    # Netlify deployment config
 ├── package.json
@@ -155,8 +155,6 @@ import FlickrImage from '../components/FlickrImage.astro';
 
 ## 🎨 Customization
 
-## 🎨 Customization
-
 ### Modern CSS System
 
 This project uses a modern CSS architecture with:
@@ -167,7 +165,7 @@ This project uses a modern CSS architecture with:
 - **Custom Media Queries** - Reusable breakpoint definitions
 - **Utility Classes** - Semantic utility classes for common patterns
 
-#### Design Tokens Available:
+#### Design Tokens Available
 
 ```css
 /* Colors */
@@ -185,7 +183,7 @@ This project uses a modern CSS architecture with:
 --font-weight-bold: 700;
 ```
 
-#### Utility Classes:
+#### Utility Classes
 
 - `.container` - Max-width container with responsive padding
 - `.btn` / `.btn--primary` / `.btn--secondary` - Button styles
@@ -252,25 +250,17 @@ formatting with the following features:
 - **VS Code integration** with format-on-save enabled
 - **Customized settings** optimized for multilingual content
 
-### Prettier Commands:
+### Prettier Commands
 
 - `pnpm format` - Format all files
 - `pnpm format:check` - Check formatting without changing files
 - Files are automatically formatted on save in VS Code
 
-### Configuration:
+### Configuration
 
 - `.prettierrc.json` - Prettier configuration
 - `.prettierignore` - Files to exclude from formatting
 - `.vscode/settings.json` - VS Code integration settings
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test accessibility with screen readers
-5. Submit a pull request
 
 ## 📄 License
 
@@ -279,10 +269,10 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 🔗 Links
 
 - [Astro Documentation](https://docs.astro.build)
-- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
+- [PostCSS Documentation](https://postcss.org/docs/)
 - [Flickr API Documentation](https://www.flickr.com/services/api/)
 - [Web Accessibility Guidelines](https://www.w3.org/WAI/WCAG21/quickref/)
 
 ---
 
-Built with ❤️ using Astro and Tailwind CSS
+Built with ❤️ using Astro
