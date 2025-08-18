@@ -9,7 +9,8 @@ integration for image management and is optimized for Netlify deployment.
 - **Multilingual Support**: Full internationalization with Finnish, Swedish, and
   English
 - **Accessibility First**: WCAG 2.1 AA compliant with screen reader support
-- **Modern Tech Stack**: Astro + TypeScript + Tailwind CSS
+- **Modern Tech Stack**: Astro + TypeScript + Modern CSS with PostCSS
+- **Modern CSS System**: Custom properties, nesting, and PostCSS plugins
 - **Flickr Integration**: Custom component for seamless photo gallery
   integration
 - **Responsive Design**: Mobile-first, works on all devices
@@ -21,7 +22,7 @@ integration for image management and is optimized for Netlify deployment.
 ## 🛠 Tech Stack
 
 - **Framework**: [Astro](https://astro.build/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Styling**: [PostCSS](https://postcss.org/) with modern CSS features
 - **Language**: TypeScript
 - **Package Manager**: PNPM
 - **Deployment**: Netlify
@@ -154,11 +155,49 @@ import FlickrImage from '../components/FlickrImage.astro';
 
 ## 🎨 Customization
 
+## 🎨 Customization
+
+### Modern CSS System
+
+This project uses a modern CSS architecture with:
+
+- **CSS Custom Properties** - Design tokens for colors, spacing, typography
+- **PostCSS** - Future CSS features available today
+- **CSS Nesting** - Sass-like nesting without Sass
+- **Custom Media Queries** - Reusable breakpoint definitions
+- **Utility Classes** - Semantic utility classes for common patterns
+
+#### Design Tokens Available:
+
+```css
+/* Colors */
+--color-primary: #3b82f6;
+--color-text: #1f2937;
+--color-background: #ffffff;
+
+/* Spacing */
+--space-xs: 0.25rem;
+--space-md: 1rem;
+--space-xl: 2rem;
+
+/* Typography */
+--font-size-base: 1rem;
+--font-weight-bold: 700;
+```
+
+#### Utility Classes:
+
+- `.container` - Max-width container with responsive padding
+- `.btn` / `.btn--primary` / `.btn--secondary` - Button styles
+- `.card` - Card component with shadow and hover effects
+- `.grid` / `.grid--2` / `.grid--3` - Responsive grid layouts
+- `.text--center` / `.text--large` / `.text--muted` - Typography utilities
+
 ### Styling
 
-- Edit `src/styles/global.css` for global styles
-- Modify Tailwind classes in components
-- Update the color scheme in `tailwind.config.js` (if needed)
+- Edit `src/styles/global.css` for design tokens and global styles
+- Use CSS custom properties for consistent theming
+- Follow the established naming conventions for new utility classes
 
 ### Layout
 

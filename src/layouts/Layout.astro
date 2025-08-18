@@ -34,72 +34,41 @@ const defaultDescription = t('site.description');
     <meta property="twitter:title" content={`${title} | ${t('site.title')}`} />
     <meta property="twitter:description" content={description || defaultDescription} />
   </head>
-  <body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100">
-    <a
-      href="#main-content"
-      class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-blue-600 text-white px-4 py-2 rounded z-50"
-    >
-      Skip to main content
-    </a>
+  <body>
+    <a href="#main-content" class="skip-link"> Skip to main content </a>
 
-    <header
-      class="bg-white dark:bg-gray-800 shadow-sm border-b border-gray-200 dark:border-gray-700"
-    >
-      <nav
-        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
-        role="navigation"
-        aria-label="Main navigation"
-      >
-        <div class="flex justify-between items-center h-16">
-          <div class="flex-shrink-0">
-            <a
-              href="/"
-              class="text-xl font-bold text-blue-600 dark:text-blue-400 focus:ring-2 focus:ring-blue-500 focus:outline-none rounded"
-            >
+    <header class="header">
+      <nav class="container" role="navigation" aria-label="Main navigation">
+        <div class="nav">
+          <div class="nav__brand">
+            <a href="/" class="nav__logo">
               {t('site.title')}
             </a>
           </div>
 
-          <div class="hidden md:block">
-            <div class="ml-10 flex items-baseline space-x-4">
-              <a
-                href="/"
-                class="px-3 py-2 rounded-md text-sm font-medium hover:text-blue-600 dark:hover:text-blue-400 focus:ring-2 focus:ring-blue-500 focus:outline-none"
-              >
-                {t('nav.home')}
-              </a>
-              <a
-                href="/about"
-                class="px-3 py-2 rounded-md text-sm font-medium hover:text-blue-600 dark:hover:text-blue-400 focus:ring-2 focus:ring-blue-500 focus:outline-none"
-              >
-                {t('nav.about')}
-              </a>
-              <a
-                href="/portfolio"
-                class="px-3 py-2 rounded-md text-sm font-medium hover:text-blue-600 dark:hover:text-blue-400 focus:ring-2 focus:ring-blue-500 focus:outline-none"
-              >
-                {t('nav.portfolio')}
-              </a>
-              <a
-                href="/blog"
-                class="px-3 py-2 rounded-md text-sm font-medium hover:text-blue-600 dark:hover:text-blue-400 focus:ring-2 focus:ring-blue-500 focus:outline-none"
-              >
-                {t('nav.blog')}
-              </a>
-              <a
-                href="/contact"
-                class="px-3 py-2 rounded-md text-sm font-medium hover:text-blue-600 dark:hover:text-blue-400 focus:ring-2 focus:ring-blue-500 focus:outline-none"
-              >
-                {t('nav.contact')}
-              </a>
-            </div>
+          <div class="nav__menu">
+            <a href="/" class="nav__link">
+              {t('nav.home')}
+            </a>
+            <a href="/about" class="nav__link">
+              {t('nav.about')}
+            </a>
+            <a href="/portfolio" class="nav__link">
+              {t('nav.portfolio')}
+            </a>
+            <a href="/blog" class="nav__link">
+              {t('nav.blog')}
+            </a>
+            <a href="/contact" class="nav__link">
+              {t('nav.contact')}
+            </a>
           </div>
 
           <!-- Language Switcher -->
-          <div class="flex items-center space-x-2">
+          <div class="nav__lang">
             <select
               id="language-select"
-              class="text-sm border border-gray-300 dark:border-gray-600 rounded px-2 py-1 bg-white dark:bg-gray-700 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+              class="lang-select"
               onchange="window.location.href = this.value"
               aria-label="Select language"
             >
@@ -112,13 +81,13 @@ const defaultDescription = t('site.description');
       </nav>
     </header>
 
-    <main id="main-content" class="min-h-screen">
+    <main id="main-content">
       <slot />
     </main>
 
-    <footer class="bg-gray-50 dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700">
-      <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
-        <div class="text-center text-sm text-gray-600 dark:text-gray-400">
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__content">
           <p>&copy; {new Date().getFullYear()} {t('site.title')}. {t('footer.rights')}.</p>
         </div>
       </div>
@@ -127,33 +96,99 @@ const defaultDescription = t('site.description');
 </html>
 
 <style>
-  /* Custom focus styles for better accessibility */
-  :focus-visible {
-    outline: 2px solid #3b82f6;
-    outline-offset: 2px;
+  /* Header Styles */
+  .header {
+    background-color: var(--color-background);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
   }
 
-  /* Screen reader only content */
-  .sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 4rem;
+    gap: var(--space-md);
   }
 
-  .sr-only:focus {
-    position: static;
-    width: auto;
-    height: auto;
-    padding: inherit;
-    margin: inherit;
-    overflow: visible;
-    clip: auto;
-    white-space: normal;
+  .nav__brand {
+    flex-shrink: 0;
+  }
+
+  .nav__logo {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-primary);
+    text-decoration: none;
+    border-radius: var(--radius-md);
+
+    &:hover {
+      color: var(--color-primary-dark);
+      text-decoration: none;
+    }
+  }
+
+  .nav__menu {
+    display: none;
+    align-items: center;
+    gap: var(--space-md);
+
+    @media --screen-md {
+      display: flex;
+    }
+  }
+
+  .nav__link {
+    padding: var(--space-sm) var(--space-md);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text);
+    text-decoration: none;
+    border-radius: var(--radius-md);
+    transition: color var(--transition-fast);
+
+    &:hover {
+      color: var(--color-primary);
+      text-decoration: none;
+    }
+  }
+
+  .nav__lang {
+    display: flex;
+    align-items: center;
+  }
+
+  .lang-select {
+    font-size: var(--font-size-sm);
+    padding: var(--space-xs) var(--space-sm);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 2px;
+    }
+  }
+
+  /* Footer Styles */
+  .footer {
+    background-color: var(--color-background-secondary);
+    border-top: 1px solid var(--color-border);
+    margin-top: auto;
+  }
+
+  .footer__content {
+    padding: var(--space-2xl) 0;
+    text-align: center;
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+  }
+
+  /* Main content */
+  main {
+    min-height: calc(100vh - 4rem - 6rem); /* Subtract header and footer approximate heights */
   }
 </style>
