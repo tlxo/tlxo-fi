@@ -8,6 +8,7 @@ export const defaultLang = 'en';
 
 export const ui = {
   en: {
+  'lang.name': 'English',
     'nav.home': 'Home',
     'nav.about': 'About',
     'nav.blog': 'Blog',
@@ -18,6 +19,7 @@ export const ui = {
     'footer.rights': 'All wrongs reversed',
   },
   fi: {
+  'lang.name': 'Suomi',
     'nav.home': 'Etusivu',
     'nav.about': 'Tietoja',
     'nav.blog': 'Blogi',
@@ -28,6 +30,7 @@ export const ui = {
     'footer.rights': 'Kaikki vääryydet oikaistaan',
   },
   sv: {
+  'lang.name': 'Svenska',
     'nav.home': 'Hem',
     'nav.about': 'Om',
     'nav.blog': 'Blogg',
