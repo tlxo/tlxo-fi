@@ -9,19 +9,19 @@ module.exports = [
       parser: tsParser,
       parserOptions: {
         ecmaVersion: 'latest',
-        sourceType: 'module'
-      }
+        sourceType: 'module',
+      },
     },
     plugins: {
-      '@typescript-eslint': tsPlugin
+      '@typescript-eslint': tsPlugin,
     },
-    rules: {}
+    rules: {},
   },
   {
     files: ['**/*.astro'],
     // Use the Astro parser and configure it to use the TypeScript parser
     plugins: {
-      astro: astroPlugin
+      astro: astroPlugin,
     },
     languageOptions: {
       parser: require('astro-eslint-parser'),
@@ -29,9 +29,9 @@ module.exports = [
         // parser to be used for the script blocks inside .astro files
         parser: tsParser,
         ecmaVersion: 'latest',
-        sourceType: 'module'
-      }
+        sourceType: 'module',
+      },
     },
-    processor: 'astro/astro'
-  }
+    processor: 'astro/astro',
+  },
 ];

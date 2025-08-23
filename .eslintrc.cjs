@@ -9,7 +9,7 @@ module.exports = {
     'eslint:recommended',
     'plugin:@typescript-eslint/recommended',
     'plugin:astro/recommended',
-    'prettier'
+    'prettier',
   ],
   parser: '@typescript-eslint/parser',
   plugins: ['@typescript-eslint'],
@@ -18,10 +18,10 @@ module.exports = {
       files: ['*.astro'],
       parser: 'astro-eslint-parser',
       // let plugin:astro handle the parsing of script blocks
-      processor: 'astro/astro'
-    }
+      processor: 'astro/astro',
+    },
   ],
   rules: {
     // project-specific rules can go here
-  }
+  },
 };
