@@ -1,6 +1,7 @@
 # Multilingual Portfolio & Blog
 
 [![CI](https://github.com/tlxo/tlxo-fi/actions/workflows/ci.yml/badge.svg)](https://github.com/tlxo/tlxo-fi/actions/workflows/ci.yml)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/269ec2af-b6fa-47cc-b869-459d37eb0b7e/deploy-status)](https://app.netlify.com/projects/tlxo-fi-blog/deploys)
 
 A modern, multilingual (Finnish, Swedish, English) personal portfolio and blog
 built with Astro, PostCSS, and designed for accessibility. Features Flickr
@@ -28,7 +29,6 @@ integration for image management and is optimized for Netlify deployment.
 - **Language**: TypeScript
 - **Package Manager**: PNPM
 - **Deployment**: Netlify
-  [![Netlify Status](https://api.netlify.com/api/v1/badges/269ec2af-b6fa-47cc-b869-459d37eb0b7e/deploy-status)](https://app.netlify.com/projects/tlxo-fi-blog/deploys)
 - **Image Repository**: Flickr
 
 ## 📁 Project Structure
