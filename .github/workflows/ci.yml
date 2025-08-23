@@ -24,10 +24,16 @@ jobs:
           node-version: ${{ matrix.node-version }}
           cache: "pnpm"
 
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v2
-        with:
-          version: 8
+      - name: Ensure pnpm is available
+        run: |
+          # Try Corepack first (recommended on GitHub runners)
+          corepack enable || true
+          corepack prepare pnpm@8 --activate || true
+          # Fallback: globally install pnpm if Corepack didn't provide it
+          if ! command -v pnpm >/dev/null 2>&1; then
+            echo "pnpm not found via Corepack, installing via npm..."
+            npm install -g pnpm@8
+          fi
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
@@ -59,10 +65,14 @@ jobs:
           node-version: 20
           cache: "pnpm"
 
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v2
-        with:
-          version: 8
+      - name: Ensure pnpm is available
+        run: |
+          corepack enable || true
+          corepack prepare pnpm@8 --activate || true
+          if ! command -v pnpm >/dev/null 2>&1; then
+            echo "pnpm not found via Corepack, installing via npm..."
+            npm install -g pnpm@8
+          fi
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
