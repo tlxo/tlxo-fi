@@ -18,7 +18,11 @@ export function useTranslations(lang: keyof typeof ui) {
     const langPack = (ui as any)[lang] || (ui as any)[defaultLang];
     const fallbackPack = (ui as any)[defaultLang];
     // Try lang pack first, then fallback, else empty string
-    return (langPack && langPack[key as keyof typeof langPack]) ?? (fallbackPack && fallbackPack[key as keyof typeof fallbackPack]) ?? '';
+    return (
+      (langPack && langPack[key as keyof typeof langPack]) ??
+      (fallbackPack && fallbackPack[key as keyof typeof fallbackPack]) ??
+      ''
+    );
   };
 }
 

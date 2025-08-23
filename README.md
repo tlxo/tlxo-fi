@@ -1,5 +1,7 @@
 # Multilingual Portfolio & Blog
 
+[![CI](https://github.com/tlxo/tlxo-fi/actions/workflows/ci.yml/badge.svg)](https://github.com/tlxo/tlxo-fi/actions/workflows/ci.yml)
+
 A modern, multilingual (Finnish, Swedish, English) personal portfolio and blog
 built with Astro, PostCSS, and designed for accessibility. Features Flickr
 integration for image management and is optimized for Netlify deployment.
