@@ -13,31 +13,10 @@ const t = useTranslations(lang);
       <p class="mt-4">{t('site.description')}</p>
       <p class="mt-6">Hei — tämä on lyhyt esittelysivu suomeksi. Lisään sisältöä myöhemmin.</p>
 
-      <nav class="mt-6" aria-label="Suomen sivu links">
+      <nav class="mt-6" aria-label="Svenska sida links">
         <a href="/" class="lang-link">English</a>
-        <a href="/sv" class="lang-link" style="margin-left: var(--space-sm);">Svenska</a>
-        --- import Layout from '../../layouts/Layout.astro'; import {
-          (getLangFromUrl, useTranslations)
-        } from '../../i18n/utils'; const lang = getLangFromUrl(Astro.url); const t = useTranslations(lang);
-        ---
-
-        <Layout title={t('site.title')}>
-          <section class="section py-20">
-            <div class="container">
-              <h1 class="text-3xl font-bold">{t('site.title')}</h1>
-              <p class="mt-4">{t('site.description')}</p>
-              <p class="mt-6">
-                Hei — tämä on lyhyt esittelysivu suomeksi. Lisään sisältöä myöhemmin.
-              </p>
-
-              <nav class="mt-6" aria-label="Suomen sivu links">
-                <a href="/" class="lang-link">English</a>
-                <a href="/sv" class="lang-link" style="margin-left: var(--space-sm);">Svenska</a>
-              </nav>
-            </div>
-          </section>
-        </Layout>
+        <a href="/fi" class="lang-link" style="margin-left: var(--space-sm);">Suomi</a>
       </nav>
     </div>
-  </section></Layout
->
+  </section>
+</Layout>
